@@ -1,0 +1,7 @@
+[('preprocessor', Preprocessor(categorical_columns=['MaritalStatus', 'HomeOwnershipStatus',
+                                  'LoanPurpose', 'PreviousLoanDefaults',
+                                  'EmploymentStatus', 'EducationLevel'],
+             numeric_columns=['BankruptcyHistory', 'Experience', 'AnnualIncome',
+                              'MonthlyLoanPayment', 'TotalDebtToIncomeRatio',
+                              'UtilityBillsPaymentHistory', 'BaseInterestRate',
+                    ...

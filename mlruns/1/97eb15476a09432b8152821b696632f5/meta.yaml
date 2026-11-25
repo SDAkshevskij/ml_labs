@@ -1,0 +1,15 @@
+artifact_uri: ./mlruns/1/97eb15476a09432b8152821b696632f5/artifacts
+end_time: 1795544942937
+entry_point_name: ''
+experiment_id: '1'
+lifecycle_stage: active
+run_id: 97eb15476a09432b8152821b696632f5
+run_name: baseline
+run_uuid: 97eb15476a09432b8152821b696632f5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1795544942792
+status: 4
+tags: []
+user_id: linuser
