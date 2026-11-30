@@ -1,0 +1,38 @@
+artifact_path: model
+flavors:
+  python_function:
+    env: conda.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.7.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.0.2
+mlflow_version: 1.30.1
+model_uuid: 41306b951fad4739b3dc3987f1b59a75
+run_id: ea51449cd02941ce8d4deeb8a780a54d
+signature:
+  inputs: '[{"name": "Age", "type": "double"}, {"name": "AnnualIncome", "type": "double"},
+    {"name": "CreditScore", "type": "double"}, {"name": "LoanAmount", "type": "double"},
+    {"name": "LoanDuration", "type": "double"}, {"name": "MaritalStatus", "type":
+    "string"}, {"name": "NumberOfDependents", "type": "double"}, {"name": "HomeOwnershipStatus",
+    "type": "string"}, {"name": "MonthlyDebtPayments", "type": "double"}, {"name":
+    "CreditCardUtilizationRate", "type": "double"}, {"name": "NumberOfOpenCreditLines",
+    "type": "double"}, {"name": "NumberOfCreditInquiries", "type": "double"}, {"name":
+    "DebtToIncomeRatio", "type": "double"}, {"name": "BankruptcyHistory", "type":
+    "double"}, {"name": "LoanPurpose", "type": "string"}, {"name": "PreviousLoanDefaults",
+    "type": "double"}, {"name": "PaymentHistory", "type": "double"}, {"name": "LengthOfCreditHistory",
+    "type": "double"}, {"name": "SavingsAccountBalance", "type": "double"}, {"name":
+    "CheckingAccountBalance", "type": "double"}, {"name": "TotalAssets", "type": "double"},
+    {"name": "TotalLiabilities", "type": "double"}, {"name": "MonthlyIncome", "type":
+    "double"}, {"name": "UtilityBillsPaymentHistory", "type": "double"}, {"name":
+    "JobTenure", "type": "double"}, {"name": "EmploymentStatus", "type": "string"},
+    {"name": "EducationLevel", "type": "string"}, {"name": "Experience", "type": "double"},
+    {"name": "NetWorth", "type": "double"}, {"name": "BaseInterestRate", "type": "double"},
+    {"name": "InterestRate", "type": "double"}, {"name": "MonthlyLoanPayment", "type":
+    "double"}, {"name": "TotalDebtToIncomeRatio", "type": "double"}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+utc_time_created: '2026-11-25 15:56:24.892443'
